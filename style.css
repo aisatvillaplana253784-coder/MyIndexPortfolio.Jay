@@ -140,10 +140,7 @@ line-height: 1.8;
 }
 
 #about {
-background-image: url("YOUR-PHOTO-URL-HERE");
-background-size: cover;
-background-position: center;
-background-repeat: no-repeat;
+    background-color: #191970;
 }
 
 #about p {
