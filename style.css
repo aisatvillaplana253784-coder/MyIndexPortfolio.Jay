@@ -748,3 +748,20 @@ padding: 6px 10px;
 border-radius: 8px;
 
 }
+
+/* VIDEO SECTION */
+.video-section {
+    text-align: center;
+    margin: 30px auto;
+}
+
+.video-section iframe {
+    width: 90%;
+    max-width: 560px;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    border: none;
+    border-radius: 12px;
+}
+Compose
+
